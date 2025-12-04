@@ -225,7 +225,7 @@ h3,
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background-image: url('../../assets/images/p-hero.png');
+  background-image: url('../assets/images/p-hero.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -428,7 +428,7 @@ h3,
 }
 
 .support-section {
-  background-image: url('../../assets/images/p-help.png');
+  background-image: url('../assets/images/p-help.png');
   background-repeat: no-repeat;
   background-size: cover;
   padding-block: 60px;
